@@ -64,7 +64,7 @@ Password Cracking Suite/
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/password-cracking-suite.git
+git clone https://github.com/Aatithyabh/password-cracking-suite.git
 cd password-cracking-suite
 
 # (Optional) Create a virtual environment
